@@ -2,7 +2,7 @@
 
 Two computer organization projects explore how C programs translate into RISC-V instructions and how memory access patterns affect cache performance.
 
-## PA1 · RISC-V Inline Assembly
+## RISC-V Inline Assembly
 
 The [inline assembly snippets](riscv-inline-assembly/) implement three algorithms inside C programs.
 
@@ -14,7 +14,7 @@ The [inline assembly snippets](riscv-inline-assembly/) implement three algorithm
 
 The PA1 reference snippets are by JKaiWang and are included with permission.
 
-## PA3 · Cache Simulation and Matrix Optimization
+## Cache Simulation and Matrix Optimization
 
 The [cache and matrix project](cache-simulation-and-matrix-optimization/) includes a modified Spike cache simulator and baseline and optimized versions of matrix transpose and multiplication.
 
